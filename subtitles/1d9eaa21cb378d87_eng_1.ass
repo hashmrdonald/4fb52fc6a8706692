@@ -1,0 +1,74 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(117,257,525,263)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H4A6AF1&}The Red Ranger and the Demon Queen's Children
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(117,263,525,269)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H5680F5&}The Red Ranger and the Demon Queen's Children
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(268,106,385,112)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H2015E6&}Episode 05
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(268,112,385,118)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H2E30EA&}Episode 05
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(268,118,385,124)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H3B4AEE&}Episode 05
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(268,124,385,130)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H4865F1&}Episode 05
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(268,130,385,136)\pos(325,130)\fs25\3c&HB8CAFE&\bord1.5\fad(481,1)\c&H5680F5&}Episode 05
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(117,233,525,239)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H1A10DF&}The Red Ranger and the Demon Queen's Children
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(117,239,525,245)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H2626E3&}The Red Ranger and the Demon Queen's Children
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(117,245,525,251)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H323DE8&}The Red Ranger and the Demon Queen's Children
+Dialogue: 0,0:02:47.19,0:02:51.03,sign_ArialBlack,Sign,0000,0000,0000,,{\clip(117,251,525,257)\pos(320,230)\an8\fs31\3c&HB8CAFE&\bord1.5\fad(481,1)\fscx67\c&H3E53EC&}The Red Ranger and the Demon Queen's Children
+Dialogue: 0,0:04:43.23,0:04:45.44,sign_TimesNewRoman,,0000,0000,0000,,{\i1\an8\fs30\c&H009BFF&\fad(500,1)}Brave Ray {\c&HFFFF10&}Kizuna Slash
+Dialogue: 0,0:05:42.50,0:05:45.41,sign_TimesNewRoman,Sign,0000,0000,0000,,{\fs23\i1\c&HB64F65&\frz12.8\pos(278.285,216.952)\fad(634,1)}Vrykolakas\N{\c&HB5ADA9&\fs27}Silver Wolf {\c&HDC8B58&}of Usurpation
+Dialogue: 0,0:07:42.00,0:07:44.71,sign_TimesNewRoman,Sign,0000,0000,0000,,{\i1\an1\fs10\c&HE6E0DF&\bord2\fad(351,1)\fsp.8\pos(296.286,281.714)}Trust Comes First! The Boss Warrior!!
+Dialogue: 0,0:08:37.93,0:08:41.02,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\c&HCB0046&\3c&HFFFFFF&\shad0\bord1.5\fad(400,1)}Royal Demons\N{\c&H0C00F9&\fs25}The Ever-Laughing Abudabi
+Dialogue: 0,0:08:41.04,0:08:46.00,sign_Arial,Eyecatch 1,0000,0000,0000,,{\fs8\an7\3c&H3A2619&\shad0\bord4\fad(1025,1)\pos(190.667,168)}Syringe for drawing blood. \NAlways clean thanks to purifying magic.
+Dialogue: 0,0:08:41.29,0:08:46.00,sign_Arial,Eyecatch 1,0000,0000,0000,,{\fs8\an7\3c&H3A2619&\shad0\bord4\fad(1025,1)\pos(356.667,155.333)}A broom that is capable of fight when used in combination with wind\Nmagic. A magic tool that Yihdra created based on a flying broom\N she read about in a picture book as a child.
+Dialogue: 0,0:08:41.54,0:08:46.00,sign_Arial,Eyecatch 1,0000,0000,0000,,{\fs8\an7\3c&H3A2619&\shad0\bord4\fad(1025,1)\pos(64,268)}Yihdra's sub-weapon. The magic gem in it is small,\N but high in purity,\N making it comparable in function to her staff.
+Dialogue: 0,0:08:41.79,0:08:46.00,sign_Arial,Eyecatch 1,0000,0000,0000,,{\fs8\an7\3c&H3A2619&\shad0\bord4\fad(1025,1)\pos(277.333,292)}Yihdra's main weapon, which amplifies mana in order to increase the effectiveness of magic.\N The magic gem at the tip was passed down from Yihdra's grandmother.
+Dialogue: 0,0:08:43.17,0:08:46.00,sign_TrebuchetMS,Eyecatch 1,0000,0000,0000,,{\i1\c&HD13BB7&\3c&HFD90F5&\shad0\bord1.5\frz6.15\fs23\fsp2\fad(647,1)\pos(527.334,49.333)}Broom
+Dialogue: 0,0:08:43.17,0:08:46.00,sign_TrebuchetMS,Eyecatch 1,0000,0000,0000,,{\i1\c&HD13BB7&\3c&HFD90F5&\shad0\bord1.5\frz6.15\fs23\fad(647,1)\pos(283.333,134)}Syringe
+Dialogue: 0,0:08:43.17,0:08:46.00,sign_TrebuchetMS,Eyecatch 1,0000,0000,0000,,{\an8\i1\c&HD13BB7&\3c&HFD90F5&\shad0\bord1.5\frz6.15\fs23\fad(647,1)\pos(473.333,214)}Staff
+Dialogue: 0,0:08:43.17,0:08:46.00,sign_TrebuchetMS,Eyecatch 1,0000,0000,0000,,{\i1\c&HD13BB7&\fsp6\3c&HFD90F5&\shad0\bord1.5\frz6.15\fs23\fad(647,1)\pos(172.666,228.667)}Wand
+Dialogue: 0,0:08:47.92,0:08:51.01,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H621A5E&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(497.8,194.667)}Birthday
+Dialogue: 0,0:08:48.34,0:08:51.01,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H621A5E&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(509.134,231.333)}Hobbies\N{\fscx90}Special Skills
+Dialogue: 0,0:08:48.67,0:08:51.01,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&H621A5E&\fs13\fad(1151,1)\blur2\c&H45F3DA&\an4\pos(489.134,270)}Wish
+Dialogue: 0,0:08:48.67,0:08:51.01,sign_Verdana,Eyecatch 2,0000,0000,0000,,{\shad0\3c&HA5679A&\fs8\fad(1151,1)\blur2\an8\pos(477.066,298.6)}The Demon Queen's Smile
+Dialogue: 0,0:08:48.67,0:08:51.01,sign_Verdana,,0000,0000,0000,,{\shad0\3c&HA5679A&\fs15\fad(305,1)\blur2\pos(483,153)\fsp6}Abudabi
+Dialogue: 0,0:12:18.32,0:12:21.93,sign_TimesNewRoman,Sign,0000,0000,0000,,{\an8\i1\fs40\c&H271BF7&\4c&H8222FF&\fad(601,1)}Ifrit Blow
+Dialogue: 0,0:14:53.01,0:14:56.93,sign_TimesNewRoman,Sign,0000,0000,0000,,{\i1\an1\fs10\c&HE6E0DF&\bord2\fad(351,1)\fsp1\pos(319.143,284)}Those Who Dance In Love!
+
+ 
